@@ -1,0 +1,20 @@
+{
+  "n_raw": 204469,
+  "n_window": 96719,
+  "n_sample": 20000,
+  "n_modeled": 19996,
+  "n_train": 18653,
+  "n_holdout": 1343,
+  "k": 2,
+  "silhouette_train": 0.6995645412116354,
+  "silhouette_holdout": 0.7528947732042712,
+  "stability_ari": 0.9917909252684032,
+  "model_features": [
+    "fee_pct",
+    "fx_margin_pct"
+  ],
+  "east_africa_n": 1467,
+  "negative_cost_excluded": 887,
+  "projection_duplicates": 5258,
+  "holdout_quarter": "2025Q3"
+}

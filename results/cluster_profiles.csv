@@ -1,0 +1,3 @@
+cluster,observations,median_fee_pct,median_fx_margin_pct,median_total_cost_pct,mean_total_cost_pct,corridors,providers,share_pct
+0,17210,2.495,1.62,4.45,5.187,353,403,92.26
+1,1443,15.493,1.5,17.5,21.025,185,107,7.74

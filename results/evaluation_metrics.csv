@@ -1,0 +1,2 @@
+n_raw,n_window,n_sample,n_modeled,n_train,n_holdout,k,silhouette_train,silhouette_holdout,stability_ari,model_features,east_africa_n,negative_cost_excluded,projection_duplicates,holdout_quarter
+204469,96719,20000,19996,18653,1343,2,0.6995645412116354,0.7528947732042712,0.9917909252684032,"['fee_pct', 'fx_margin_pct']",1467,887,5258,2025Q3
